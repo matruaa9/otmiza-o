@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drake Otimização</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(90deg, #00ffcc, #0066ff);
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #00ffcc;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00cc99;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>⚡ Drake Otimização ⚡</header>
+
+<div class="container">
+
+<div class="card">
+<h2>🚀 Pack de Otimização</h2>
+<p>Baixe meu pack completo para deixar seu PC mais rápido e melhorar FPS em jogos!</p>
+
+<button onclick="baixar()">⬇️ Baixar Pack</button>
+</div>
+
+<div class="card">
+<h2>🔥 Dicas de Otimização</h2>
+<ul>
+<li>✔️ Desative programas na inicialização</li>
+<li>✔️ Use SSD (melhora MUITO o desempenho)</li>
+<li>✔️ Atualize drivers da placa de vídeo</li>
+<li>✔️ Limpe arquivos temporários</li>
+<li>✔️ Use plano de energia em "Alto desempenho"</li>
+<li>✔️ Feche apps em segundo plano</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🎮 Otimização para Jogos</h2>
+<ul>
+<li>✔️ Use gráficos no médio/baixo para mais FPS</li>
+<li>✔️ Ative modo jogo do Windows</li>
+<li>✔️ Desative overlays (Discord, Nvidia, etc)</li>
+<li>✔️ Ajuste resolução para melhor performance</li>
+</ul>
+</div>
+
+</div>
+
+<footer>
+© 2026 Drake Otimização - Todos os direitos reservados
+</footer>
+
+<script>
+function baixar() {
+    window.open("https://www.mediafire.com/file/p7wfd3ty56d4nsc/Otimiza%C3%A7%C3%A3o+drake.zip/file", "_blank");
+}
+</script>
+
+</body>
+</html>
